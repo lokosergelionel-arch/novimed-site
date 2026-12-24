@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger NoviMed — pharmacies de garde et médicaments au Togo</title>
+<meta name="description" content="NoviMed vous indique les pharmacies de garde près de chez vous et quelle pharmacie a votre médicament. Appli gratuite sur Android et iPhone.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.novimedtg.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NoviMed">
+<meta property="og:title" content="NoviMed — les pharmacies de garde près de chez vous">
+<meta property="og:description" content="Trouvez en un geste les pharmacies de garde et vos médicaments au Togo. Appli gratuite.">
+<meta property="og:image" content="https://www.novimedtg.com/og-image.jpg">
+<meta property="og:url" content="https://www.novimedtg.com/telecharger">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0056b3">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0056b3;--blue-d:#003f86;--green:#16a34a;--ink:#0b1a33;--muted:#5b6b82;--bg:#f3f6fb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+.card{width:100%;max-width:420px;background:#fff;border-radius:24px;padding:32px 24px;text-align:center;box-shadow:0 18px 50px rgba(11,26,51,.10)}
+.logo{width:180px;height:auto;margin:0 auto 20px;display:block}
+h1{font-family:Sora,system-ui,sans-serif;font-size:1.45rem;line-height:1.25;letter-spacing:-.02em;margin-bottom:10px}
+p{color:var(--muted);line-height:1.55;margin-bottom:22px}
+.status{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--blue);font-weight:700;margin-bottom:20px}
+.spin{width:18px;height:18px;border-radius:50%;border:3px solid #cfe0f5;border-top-color:var(--blue);animation:s 1s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
+.btns{display:grid;gap:12px}
+a.store{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:14px;font-weight:700;font-size:1rem;text-decoration:none;color:#fff;background:var(--ink)}
+a.store.play{background:var(--green)}
+a.store:focus-visible{outline:3px solid #93c5fd;outline-offset:3px}
+a.store svg{width:22px;height:22px;fill:currentColor}
+.feat{list-style:none;text-align:left;margin:22px 0 0;display:grid;gap:10px;color:var(--ink);font-size:.95rem}
+.feat li{display:flex;gap:10px;align-items:flex-start}
+.feat b{color:var(--blue)}
+small{display:block;margin-top:22px;color:var(--muted);font-size:.8rem}
+small a{color:var(--blue)}
+</style>
+</head>
+<body>
+<main class="card">
+  <img class="logo" src="/novimed-logo.png" alt="NoviMed" width="180" height="67">
+  <h1>Les pharmacies de garde près de chez vous</h1>
+  <p>NoviMed vous indique en un geste les pharmacies de garde, à Lomé et dans les grandes villes du Togo. L'appli est gratuite.</p>
+  <div class="status" id="status" hidden><span class="spin" aria-hidden="true"></span><span id="statusText">Ouverture du magasin d'applications…</span></div>
+  <div class="btns">
+    <a class="store play" id="play" href="https://play.google.com/store/apps/details?id=com.novimed.app&hl=fr">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3 13.9 12 3.6 21.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1Zm11.4 10.8 2.6 2.6-11.5 6.6 8.9-9.2Zm3.9-2.2 2.4 1.4c.8.5.8 1.6 0 2.1l-2.4 1.4-2.9-2.9 2.9-2Zm-13.4-8.6 11.5 6.6-2.6 2.6-8.9-9.2Z"/></svg>
+      Télécharger sur Google Play
+    </a>
+    <a class="store" id="ios" href="https://apps.apple.com/app/id6811675793">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-4ZM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.6 2.9-1.4Z"/></svg>
+      Télécharger dans l'App Store
+    </a>
+  </div>
+  <ul class="feat">
+    <li>🌙 <span><b>Pharmacies de garde</b> de la semaine, les plus proches en premier</span></li>
+    <li>📞 <span><b>Appel et itinéraire</b> en un geste</span></li>
+    <li>💊 <span><b>Votre médicament</b> chez les pharmacies partenaires</span></li>
+  </ul>
+  <small>Un produit de SAGE EMPIRE SARL — Lomé, Togo · <a href="/">novimedtg.com</a></small>
+</main>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var ref = (params.get('r') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
+  var ua = navigator.userAgent || '';
+  var isAndroid = /android/i.test(ua);
+  var isIOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var platform = isAndroid ? 'android' : isIOS ? 'ios' : 'other';
+
+  var play = 'https://play.google.com/store/apps/details?id=com.novimed.app&hl=fr'
+    + '&referrer=' + encodeURIComponent('utm_source=partage&utm_medium=lien&utm_content=' + (ref || 'direct'));
+  var ios = 'https://apps.apple.com/app/id6811675793';
+  document.getElementById('play').href = play;
+
+  // Compte le clic (une seule fois par visite), sans bloquer la page
+  try {
+    if (!sessionStorage.getItem('nm_click')) {
+      sessionStorage.setItem('nm_click', '1');
+      fetch('https://novimed-backend.onrender.com/api/share/click', {
+        method: 'POST', keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ r: ref, platform: platform })
+      }).catch(function () {});
+    }
+  } catch (e) {}
+
+  // Sur téléphone : ouverture directe du bon magasin
+  var target = isAndroid ? play : isIOS ? ios : null;
+  if (target) {
+    var st = document.getElementById('status');
+    st.hidden = false;
+    document.getElementById('statusText').textContent = isAndroid ? 'Ouverture de Google Play…' : "Ouverture de l'App Store…";
+    setTimeout(function () { location.href = target; }, 700);
+  }
+})();
+</script>
+</body>
+</html>
